@@ -105,6 +105,21 @@
     "placeholder": false
   },
   {
+    "id": "hrs-1519",
+    "hrsId": 1519,
+    "competition": "1. HRL Sjever",
+    "club": "Dugave Odema",
+    "logo": "https://www.sportinfocentar2.com/coman/logo/1519.png",
+    "played": 11,
+    "won": 4,
+    "drawn": 1,
+    "lost": 6,
+    "goalsFor": 348,
+    "goalsAgainst": 360,
+    "points": 9,
+    "placeholder": false
+  },
+  {
     "id": "hrs-1403",
     "hrsId": 1403,
     "competition": "1. HRL Sjever",
@@ -135,21 +150,6 @@
     "placeholder": false
   },
   {
-    "id": "hrs-1519",
-    "hrsId": 1519,
-    "competition": "1. HRL Sjever",
-    "club": "Dugave Odema",
-    "logo": "https://www.sportinfocentar2.com/coman/logo/1519.png",
-    "played": 10,
-    "won": 3,
-    "drawn": 1,
-    "lost": 6,
-    "goalsFor": 316,
-    "goalsAgainst": 332,
-    "points": 7,
-    "placeholder": false
-  },
-  {
     "id": "hrs-1464",
     "hrsId": 1464,
     "competition": "1. HRL Sjever",
@@ -170,12 +170,12 @@
     "competition": "1. HRL Sjever",
     "club": "Zaprešić",
     "logo": "https://www.sportinfocentar2.com/coman/logo/1409.png",
-    "played": 10,
+    "played": 11,
     "won": 2,
     "drawn": 1,
-    "lost": 7,
-    "goalsFor": 286,
-    "goalsAgainst": 316,
+    "lost": 8,
+    "goalsFor": 314,
+    "goalsAgainst": 348,
     "points": 5,
     "placeholder": false
   },
