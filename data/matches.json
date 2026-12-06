@@ -210,8 +210,8 @@
     "homeLogo": "",
     "awayLogo": "https://www.sportinfocentar2.com/coman/logo/1519.png",
     "venue": "Arena Varaždin",
-    "homeScore": null,
-    "awayScore": null,
+    "homeScore": 36,
+    "awayScore": 26,
     "reportSlug": "",
     "placeholder": false
   },
