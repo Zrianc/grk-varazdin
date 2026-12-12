@@ -45,6 +45,21 @@
     "placeholder": false
   },
   {
+    "id": "hrs-1562",
+    "hrsId": 1562,
+    "competition": "1. HRL Sjever",
+    "club": "Slatina",
+    "logo": "https://www.sportinfocentar2.com/coman/logo/1562.png",
+    "played": 13,
+    "won": 8,
+    "drawn": 0,
+    "lost": 5,
+    "goalsFor": 414,
+    "goalsAgainst": 368,
+    "points": 16,
+    "placeholder": false
+  },
+  {
     "id": "hrs-1542",
     "hrsId": 1542,
     "competition": "1. HRL Sjever",
@@ -75,32 +90,17 @@
     "placeholder": false
   },
   {
-    "id": "hrs-1562",
-    "hrsId": 1562,
-    "competition": "1. HRL Sjever",
-    "club": "Slatina",
-    "logo": "https://www.sportinfocentar2.com/coman/logo/1562.png",
-    "played": 12,
-    "won": 7,
-    "drawn": 0,
-    "lost": 5,
-    "goalsFor": 371,
-    "goalsAgainst": 343,
-    "points": 14,
-    "placeholder": false
-  },
-  {
     "id": "hrs-1514",
     "hrsId": 1514,
     "competition": "1. HRL Sjever",
     "club": "Nexe 2",
     "logo": "https://www.sportinfocentar2.com/coman/logo/1514.png",
-    "played": 12,
+    "played": 13,
     "won": 7,
     "drawn": 0,
-    "lost": 5,
-    "goalsFor": 426,
-    "goalsAgainst": 408,
+    "lost": 6,
+    "goalsFor": 451,
+    "goalsAgainst": 451,
     "points": 14,
     "placeholder": false
   },
